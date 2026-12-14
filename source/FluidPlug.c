@@ -63,7 +63,7 @@ typedef enum {
     kPortProgram,
 } FluidSynthPluginPorts;
 
-static LV2_Handle lv2_instantiate(const struct _LV2_Descriptor* descriptor, double sampleRate, const char* bundlePath, const LV2_Feature* const* features)
+static LV2_Handle lv2_instantiate(const LV2_Descriptor* descriptor, double sampleRate, const char* bundlePath, const LV2_Feature* const* features)
 {
     const LV2_URID_Map* uridMap = NULL;
 
